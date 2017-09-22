@@ -1,0 +1,1 @@
+[Java动态代理机制详解（JDK 和CGLIB，Javassist，ASM）](http://blog.csdn.net/skiof007/article/details/52806714)
